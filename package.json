@@ -1,0 +1,20 @@
+{
+  "name": "tele-ai-bot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Bot Telegram untuk enhance foto & video dengan zawa-ai dan wink-ai",
+  "type": "module",
+  "engines": {
+    "node": ">=20.12"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "telegraf": "^4.16.3",
+    "wink-ai": "^1.5.4",
+    "zawa-ai": "^0.3.1"
+  }
+}
